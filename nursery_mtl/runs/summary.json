@@ -1,0 +1,59 @@
+{
+  "gradient_check": {
+    "all_valid": {
+      "checked_elements": 503,
+      "max_abs_deviation": 5.934153307629586e-10,
+      "tolerance": 1e-09,
+      "color_head_zero_grad": null
+    },
+    "color_missing": {
+      "checked_elements": 435,
+      "max_abs_deviation": 2.4760968189013743e-10,
+      "tolerance": 1e-09,
+      "color_head_zero_grad": true
+    }
+  },
+  "strategy_medians": {
+    "interleaved": {
+      "training_median_sec": 0.034799012006260455,
+      "spot_check_median_sec": 0.004066021996550262,
+      "total_median_sec": 0.0405254259967478,
+      "peak_rss_mib": 297.5859375
+    },
+    "grouped": {
+      "training_median_sec": 0.08371881098719314,
+      "spot_check_median_sec": 0.003298365991213359,
+      "total_median_sec": 0.08808449401112739,
+      "peak_rss_mib": 297.578125
+    }
+  },
+  "rss_pairs_by_phase": {
+    "bench": [
+      297.5859375,
+      297.578125
+    ],
+    "stop": [
+      296.5703125,
+      296.20703125
+    ],
+    "resume": [
+      296.8359375,
+      296.7109375
+    ]
+  },
+  "combined_peak_rss_mib": 595.1640625,
+  "rss_budget_mib": 1126.0,
+  "orchestration_wall_sec": 3.8896166539925616,
+  "wall_budget_sec": 20.0,
+  "recovery_anchor_valid_counts": {
+    "interleaved": [
+      32,
+      32
+    ],
+    "grouped": [
+      32,
+      32
+    ]
+  },
+  "pass": true
+}
